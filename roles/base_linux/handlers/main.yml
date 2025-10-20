@@ -1,0 +1,7 @@
+---
+# Handlers del rol base_linux
+
+- name: Reiniciar SSH
+  ansible.builtin.service:
+    name: ssh
+    state: restarted

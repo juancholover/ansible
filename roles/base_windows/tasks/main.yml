@@ -1,0 +1,33 @@
+---
+# Tareas principales para servidores Windows
+
+- name: Asegurar que WinRM está habilitado
+  ansible.windows.win_service:
+    name: WinRM
+    start_mode: auto
+    state: started
+
+- name: Actualizar todos los paquetes de Windows (si hay)
+  ansible.windows.win_updates:
+    category_names:
+      - SecurityUpdates
+      - CriticalUpdates
+    reboot: true
+  register: base_windows_updates_result
+  failed_when: false
+
+- name: Crear usuario administrador
+  ansible.windows.win_user:
+    name: "{{ admin_user }}"
+    password: "{{ admin_password }}"
+    groups: Administrators
+    state: present
+
+- name: Configurar zona horaria
+  ansible.windows.win_timezone:
+    timezone: "{{ timezone }}"
+
+- name: Crear carpeta temporal de trabajo
+  ansible.windows.win_file:
+    path: C:\Temp
+    state: directory

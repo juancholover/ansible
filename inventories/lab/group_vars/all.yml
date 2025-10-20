@@ -1,0 +1,7 @@
+---
+timezone: "UTC"
+common_packages:
+  - git
+  - curl
+  - vim
+admin_user: "ansible"

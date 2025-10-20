@@ -1,0 +1,17 @@
+# Python / Ansible
+__pycache__/
+*.pyc
+*.retry
+*.log
+*.swp
+*.bak
+.venv/
+venv/
+.vscode/
+*.vault_pass
+*.zip
+reports/
+
+# OS
+.DS_Store
+Thumbs.db

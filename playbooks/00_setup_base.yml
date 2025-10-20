@@ -1,0 +1,16 @@
+---
+- name: Configuración base del sistema Linux
+  hosts: linux
+  become: true
+  vars_files:
+    - ../inventories/lab/group_vars/vault.yml
+  roles:
+    - role: base_linux
+    - role: nginx
+
+- name: Configuración base del sistema Windows
+  hosts: windows
+  vars_files:
+    - ../inventories/lab/group_vars/vault.yml
+  roles:
+    - role: base_windows

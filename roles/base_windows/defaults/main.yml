@@ -1,0 +1,4 @@
+---
+base_windows_timezone: "SA Pacific Standard Time"
+base_windows_admin_user: "ansible"
+base_windows_admin_password: "Ansible123!"

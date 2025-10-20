@@ -1,0 +1,11 @@
+galaxy_info:
+  author: "aploi"
+  description: "Configuración base de servidores Linux (Debian/Ubuntu)"
+  license: MIT
+  min_ansible_version: "2.12"
+  platforms:
+    - name: Debian
+      versions: [bullseye, bookworm]
+    - name: Ubuntu
+      versions: [focal, jammy]
+dependencies: []

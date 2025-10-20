@@ -1,0 +1,10 @@
+---
+base_linux_timezone: "UTC"
+base_linux_admin_user: "ansible"
+base_linux_common_packages:
+  - git
+  - curl
+  - vim
+  - htop
+  - net-tools
+  - unzip

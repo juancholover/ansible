@@ -1,0 +1,25 @@
+---
+- name: Actualizar cache de paquetes
+  ansible.builtin.apt:
+    update_cache: true
+    cache_valid_time: 3600
+  when: ansible_os_family | lower == "debian"
+
+
+- name: Instalar utilidades básicas
+  ansible.builtin.apt:
+    name: "{{ base_linux_common_packages }}"
+    state: present
+  when: ansible_os_family == "Debian"
+
+- name: Crear usuario administrador
+  ansible.builtin.user:
+    name: "{{ base_linux_admin_user }}"
+    shell: /bin/bash
+    groups: sudo
+    append: true
+    state: present
+
+- name: Establecer zona horaria
+  community.general.timezone:
+    name: "{{ base_linux_timezone }}"

@@ -1,0 +1,6 @@
+---
+nginx_config_path: "/etc/nginx"
+nginx_server_name: "localhost"
+nginx_listen_port: 80
+nginx_root_path: "/var/www/html"
+nginx_index_file: "index.html"

@@ -1,0 +1,7 @@
+---
+# Handlers del rol base_windows
+
+- name: Reiniciar Windows si es necesario
+  ansible.windows.win_reboot:
+    reboot_timeout: 600
+  when: base_windows_updates_result.reboot_required | default(false)
