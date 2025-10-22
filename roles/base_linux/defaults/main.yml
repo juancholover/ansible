@@ -1,10 +1,9 @@
----
-base_linux_timezone: "UTC"
-base_linux_admin_user: "ansible"
-base_linux_common_packages:
-  - git
-  - curl
+# Variables por defecto para el rol base_linux
+
+base_linux_timezone: "America/Lima"
+
+base_linux_apt_packages:
   - vim
+  - curl
   - htop
   - net-tools
-  - unzip

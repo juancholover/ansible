@@ -1,16 +1,6 @@
----
-- name: Configuración base del sistema Linux
+- name: Prueba de conexión con Ubuntu Server
   hosts: linux
   become: true
-  vars_files:
-    - ../inventories/lab/group_vars/vault.yml
-  roles:
-    - role: base_linux
-    - role: nginx
-
-- name: Configuración base del sistema Windows
-  hosts: windows
-  vars_files:
-    - ../inventories/lab/group_vars/vault.yml
-  roles:
-    - role: base_windows
+  tasks:
+    - name: Ping al servidor remoto
+      ansible.builtin.ping:

@@ -1,11 +1,14 @@
+---
 galaxy_info:
   author: "aploi"
-  description: "Configuración base de servidores Linux (Debian/Ubuntu)"
-  license: MIT
-  min_ansible_version: "2.12"
+  description: "Configuración base de servidores Ubuntu"
+  company: "Solis Ingeniería"
+  license: "MIT"
+  min_ansible_version: "2.15"
+
   platforms:
-    - name: Debian
-      versions: [bullseye, bookworm]
     - name: Ubuntu
-      versions: [focal, jammy]
+      versions:
+        - all
+
 dependencies: []

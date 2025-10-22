@@ -1,7 +1,8 @@
----
-timezone: "UTC"
-common_packages:
-  - git
-  - curl
+# Variables globales disponibles para todos los hosts
+
+timezone: "America/Lima"
+apt_packages:
   - vim
-admin_user: "ansible"
+  - curl
+  - htop
+  - net-tools

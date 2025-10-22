@@ -1,7 +1,5 @@
----
-# Handlers del rol base_linux
-
-- name: Reiniciar SSH
+# Handlers: acciones que se ejecutan cuando un cambio ocurre
+- name: Reiniciar servicio SSH
   ansible.builtin.service:
     name: ssh
     state: restarted

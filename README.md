@@ -1,36 +1,14 @@
-# 🧩 Proyecto Ansible-Lab
+# Ansible Lab – Ubuntu Server (ESXi)
 
-Automatización de configuración, administración y mantenimiento de servidores Linux y Windows.
+Este proyecto automatiza la configuración inicial de un servidor Ubuntu Server
+instalado en VMware ESXi.
 
----
+## 🔹 Requisitos
+- Ubuntu Server accesible por SSH
+- Python y Ansible instalados en tu entorno local o WSL
 
-## 🚀 Objetivo
-
-Estandarizar configuraciones de laboratorio y prácticas de administración de sistemas mediante **Ansible**.
-
----
-
-## 📁 Estructura
-- **inventories/** → hosts, group_vars, host_vars por entorno (`lab`, `production`)
-- **playbooks/** → tareas principales (base, usuarios, nginx, backups, etc.)
-- **roles/** → código modular reusable (cada rol con tasks, defaults, handlers, meta)
-- **files/** → scripts auxiliares (bash / powershell)
-- **Makefile** → atajos para instalar, validar y ejecutar
-- **ansible.cfg** → configuración base del entorno
-
----
-
-## ⚙️ Comandos útiles
-
-```bash
-# Instalar dependencias
-make deps
-
-# Validar roles y playbooks
-make lint
-
-# Prueba en modo simulación
-make check
-
-# Ejecutar playbook base
-make run
+## 🚀 Uso rápido
+1. Edita `inventories/lab/hosts.yml` con la IP y usuario de tu servidor.
+2. Prueba conexión:
+   ```bash
+   ansible -i inventories/lab/hosts.yml linux -m ping

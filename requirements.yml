@@ -1,5 +1,3 @@
----
+# Requerimientos de colecciones
 collections:
-  - name: ansible.windows
   - name: community.general
-    version: ">=7.0.0"
